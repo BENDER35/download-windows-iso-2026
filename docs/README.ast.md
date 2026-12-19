@@ -1,5 +1,7 @@
 # download-windows-iso-2026
 
+![Logo](logo.svg)
+
 Proyeutu **download-windows-iso-2026**, disponible pa Linux, Windows, Android (APK) y Termux.
 
 - Códigu: https://github.com/BENDER35/download-windows-iso-2026
